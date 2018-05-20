@@ -1,4 +1,4 @@
-> Mad Runner - Projet ISN
+Mad Runner - Projet ISN
 Copyright (C) 2018  Ahmet ADAM, Mathéo CIMBARO
 
 This program is free software: you can redistribute it and/or modify
