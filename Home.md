@@ -5,4 +5,3 @@ Mad Runner est un jeu de course gratuit dans lequel le but est de courir le plus
 English:
 
 Mad Runner is a free-to-play game which consists in running the as fast as possible a certain distance, or running as far as possible in order to improve your character's running performance. Press the keys that appear to boost your character and press the Space bar to jump ! 
-***
